@@ -34,7 +34,7 @@ struct WebsiteFooter: HTML {
             }
             Text {
                 "&nbsp;&nbsp; | &nbsp;&nbsp; Source Code for this site is at "
-                Link("GitHub ", target: URL(static: "https://github.com/nscalemodeller/nscalemodeller-website"))
+                Link("GitHub ", target: URL(static: "https://github.com/fracturedsoftware/fracturedsoftware-website"))
             }
         }.class("d-flex justify-content-center")  /// 'bootstrap' - place side by side
         .margin(.small)
