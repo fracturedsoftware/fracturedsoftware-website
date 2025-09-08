@@ -1,7 +1,6 @@
 ---
 date: 2015-08-26 12:00
 title: New Update for MacSim
-top_post: true
 ---
 
 I am pleased to announce a new update to MacSim. It's been a long time coming and it nearly didn't happen, so I thought I'd explain what went wrong.

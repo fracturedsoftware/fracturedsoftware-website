@@ -1,3 +1,13 @@
+#### Title - seem to require this ( it gets consumed and doesn't show)
+
+
+#### MacSim
+
+An older version of MacSim can be downloaded from [here](/downloads/macsim.zip).<br>
+It will only work up to around OSX 10.13 or so and is completely unsupported.<br>
+It is also unsigned so the first time you run it you will have to approve opening it by visiting the Privacy & Security panel of the System Settings.
+
+
 
 #### Free Licence for Rondo
 

@@ -1,7 +1,7 @@
 --- 
 date: 2016-11-18 12:00
-top_post: true
 title: Rondo Discontinued
+top_post: true
 ---
 
 After a successful run of over 10 years, our MIDI playing app Rondo, has been discontinued. It still works on recent operating systems but is getting really long in the tooth and is proving impossible to update. There are vague plans for a rewrite but it could be a while. Many thanks to all the people that purchased Rondo over the years.

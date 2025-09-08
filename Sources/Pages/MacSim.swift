@@ -15,12 +15,15 @@ struct MacSim: StaticPage {
         Section{
             Text("MacSim - AVR Simulator for OSX").font(.title3).fontWeight(.thin)
             Text{
-                Link("DOWNLOAD 0.7 FREE (2.1MB)", target: "/downloads/macsim.zip")
+                Link("DOWNLOAD 0.8 b1 FREE (1.6MB)", target: "/downloads/macsim 0.8 b1.zip")
             }
         }.class("d-flex justify-content-between align-items-center p-2")
    
+        Text(markdown: result.3)
+            .horizontalAlignment(.center)
+        
         Section{
-            Image("/images/macsim.jpg").resizable()
+            Image("/images/macsim.jpg").resizable().frame(maxHeight: 400)
         }.horizontalAlignment(.center)
         .padding(.top, 15).padding(.bottom, 30)
         
@@ -51,9 +54,9 @@ struct MacSim: StaticPage {
             Text("Licence").fontWeight(.bold)
             Text("&nbsp;- MacSim is currently free &nbsp;&nbsp;| &nbsp;&nbsp;")
             Text("Current Version").fontWeight(.bold)
-            Text("&nbsp;- 0.7 &nbsp;&nbsp;| &nbsp;&nbsp;")
+            Text("&nbsp;- 0.8 &nbsp;&nbsp;| &nbsp;&nbsp;")
             Text("System Requirements").fontWeight(.bold)
-            Text("&nbsp;- OSX 10.9+")
+            Text("&nbsp;- OSX 10.14+")
         }.class("d-flex justify-content-center")  /// 'bootstrap' - place side by side
         .margin(.bottom, -15)
         .font(.xSmall)
@@ -77,7 +80,7 @@ func parseContent(content: String) ->(String, String, String, String, String){
         result
         "features2:"
         result
-        "new1:"
+        "update:"
         result
         "new2:"
         result

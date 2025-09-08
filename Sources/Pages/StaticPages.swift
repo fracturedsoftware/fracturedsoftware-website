@@ -13,7 +13,7 @@ struct Resources: StaticPage {
         Section{
             Text(title)
                 .font(.title3).fontWeight(.thin).margin(.bottom,30)
-            Text("Free Rondo Licence").font(.title4)
+            Text("").font(.title4)  /// Seem to require this or the first heading of the markdown doesn't work
             Text(markdown: str)
         }.margin(.bottom, .xLarge)
     }

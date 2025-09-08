@@ -15,7 +15,7 @@ struct WebsiteHeader: HTML {
                 Link("Blog", target: Blog())
             }
         }.class("d-flex justify-content-between align-items-center p-2")
-            .margin(.top, 40)
+            .margin(.top, 30)
         Divider()
     }
 }

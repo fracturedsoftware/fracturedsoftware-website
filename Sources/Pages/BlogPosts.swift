@@ -4,7 +4,7 @@ import Ignite
 
 struct Blog: StaticPage {
     @Environment(\.articles) var content
-    var title = "N Scale Modeller"
+    var title = "fracturedSoftware"
     var layout = BlogLayout()
 
     var body: some HTML {

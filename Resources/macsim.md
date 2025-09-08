@@ -5,9 +5,11 @@ Welcome to MacSim - the Atmel AVR microcontroller simulator for OS X! With MacSi
 
 __IMPORTANT:__ MacSim is not yet at version 1.0 and may contain bugs in some of the instructions. Code that relies on timers, eeprom or other peripherals will not work correctly as these are not yet supported, however many small programs that use just the processor work great. MacSim comes with a built in collection of examples such as finding primes and string manipulation, to get you started.
 
+An older version of MacSim can be downloaded from the [Resources](/resources) page.
+
 features1:
 * __Multiple Panels and Inspectors__  
-MacSim comes with 7 different panels that show different aspects of the simulator. The window layout can be extensively reconfigured to suit your work style.
+MacSim comes with 8 different panels that show different aspects of the simulator. The window layout can be extensively reconfigured to suit your work style.
 * __Processors supported__  
 MacSim currently supports the Atmel ATtiny2313, ATtiny84 and ATmega328 microcontrollers.
  * __Breakpoints__  
@@ -22,11 +24,11 @@ MacSim is fast! It can often run faster than the real device. Single stepping is
 A selection of built-in examples lets you get started right away.
 
 
-new1:
-* __Multiple Panels and Inspectors__  
-MacSim comes with 7 different panels that show different aspects of the simulator. The window layout can be extensively reconfigured to suit your work style.
-* __Processors supported__  
-MacSim currently supports the Atmel ATtiny2313, ATtiny84 and ATmega328 microcontrollers.
+update:
+__NEW RELEASE!__  
+Version 0.8 b1 of MacSim is now available for download at the link above. It features a greatly improved interface and numerous bug fixes.<br>
+As it uses Apples new application frameworks MacSim requires OSX version 10.14+.<br>
+It is also unsigned so the first time you run it you will have to approve opening it by visiting the Privacy & Security panel of the System Settings.<br> 
 
 
 new2:

@@ -20,7 +20,7 @@ struct MacSimSite: Site {
     var url = URL(static: "https://www.macsim.app")
     var builtInIconsEnabled = true
 
-    var author = "Peter Zegelin"
+    var author = "MacSim"
 
     var homePage = MacSim()
     var layout = MainLayout()
