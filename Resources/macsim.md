@@ -26,7 +26,7 @@ A selection of built-in examples lets you get started right away.
 
 update:
 __NEW RELEASE!__  
-Version 0.8 b1 of MacSim is now available for download at the link above. It features a greatly improved interface and numerous bug fixes.<br>
+Version 0.8 b2 of MacSim is now available for download at the link above. It features a greatly improved interface and numerous bug fixes.<br>
 As it uses Apples new application frameworks MacSim requires OSX version 10.14+.<br>
 It is also unsigned so the first time you run it you will have to approve opening it by visiting the Privacy & Security panel of the System Settings.<br> 
 

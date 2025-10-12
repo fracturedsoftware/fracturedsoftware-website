@@ -35,7 +35,7 @@ struct Post: ArticlePage{
         
         Section{
             if let previousPost{
-                Link("Previous Post", target: previousPost.path)//.margin(.leading, -10)
+                Link("Previous Post", target: previousPost.path)
             }
             if let nextPost{
                 Link("Next Post", target: nextPost.path)
