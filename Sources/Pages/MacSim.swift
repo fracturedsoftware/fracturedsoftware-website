@@ -15,7 +15,7 @@ struct MacSim: StaticPage {
         Section{
             Text("MacSim - AVR Simulator for OSX").font(.title3).fontWeight(.thin)
             Text{
-                Link("DOWNLOAD 0.8 b2 FREE (1.6MB)", target: "/downloads/macsim 0.8 b2.zip")
+                Link("DOWNLOAD 0.8 b3 FREE (1.6MB)", target: "/downloads/macsim 0.8 b3.zip")
             }
         }.class("d-flex justify-content-between align-items-center p-2")
    
